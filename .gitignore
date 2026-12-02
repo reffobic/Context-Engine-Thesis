@@ -30,3 +30,7 @@ docs/*.docx
 docs/*.png
 docs/_build_*.py
 docs/_tmp_*.py
+
+# Generated call-graph pages
+backend/call_graph_visualization.html
+backend/call_graph_d3.html
